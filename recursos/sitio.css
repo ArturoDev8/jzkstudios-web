@@ -235,3 +235,8 @@ footer.sitio .base{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:spac
 .texto>section.ficha>h2:first-child{padding-top:0;border-top:0}
 .contacto.uva aside .nota{color:var(--bruma);margin-top:6px}
 .texto>section.ficha{padding:clamp(20px,3vw,32px)}
+.flotante dl{margin:16px 0 0;display:grid;gap:10px;clear:both}
+.flotante dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(0,0,0,.1);padding-top:10px}
+.flotante dt{color:var(--tinta)}
+.flotante dd{margin:0;font-weight:500;text-align:right}
+.app-portada .guia{color:#fff;opacity:.92}
