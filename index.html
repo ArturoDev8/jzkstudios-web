@@ -126,7 +126,7 @@
 document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{
 document.querySelectorAll('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 document.querySelectorAll('.rejilla li').forEach(li=>li.hidden=b.dataset.f!=='todas'&&li.dataset.f!==b.dataset.f)})
-/*carrusel*/(()=>{
+/*carrusel*/;(()=>{
 const u=document.querySelector('.carrusel .tiempo');if(!u)return;
 const paso=()=>u.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(u).columnGap||0);
 let ocupado=false,reloj,quieto;
