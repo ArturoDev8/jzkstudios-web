@@ -126,7 +126,24 @@
 document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{
 document.querySelectorAll('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 document.querySelectorAll('.rejilla li').forEach(li=>li.hidden=b.dataset.f!=='todas'&&li.dataset.f!==b.dataset.f)})
-document.querySelectorAll('.flechas button').forEach(b=>b.onclick=()=>{const u=document.querySelector('.tiempo');u.scrollBy({left:b.dataset.d*u.clientWidth*.9,behavior:'smooth'})})
+/*carrusel*/(()=>{
+const u=document.querySelector('.carrusel .tiempo');if(!u)return;
+const paso=()=>u.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(u).columnGap||0);
+let ocupado=false,reloj,quieto;
+const acomodar=()=>{const p=paso();
+if(u.scrollLeft+u.clientWidth>=u.scrollWidth-p/2){u.append(u.firstElementChild);u.scrollLeft-=p}
+else if(u.scrollLeft<p/2){u.prepend(u.lastElementChild);u.scrollLeft+=p}};
+const ir=d=>{if(ocupado)return;ocupado=true;const p=paso();u.style.scrollSnapType='none';
+if(d<0&&u.scrollLeft<p){u.prepend(u.lastElementChild);u.scrollLeft+=p}
+if(d>0&&u.scrollLeft+u.clientWidth>u.scrollWidth-p-1){u.append(u.firstElementChild);u.scrollLeft-=p}
+u.scrollBy({left:d*p,behavior:'smooth'});
+setTimeout(()=>{u.style.scrollSnapType='';ocupado=false;acomodar()},700)};
+const programar=ms=>{clearTimeout(reloj);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+reloj=setTimeout(()=>{if(!document.hidden)ir(1);programar(5000)},ms)};
+document.querySelectorAll('.flechas button').forEach(b=>b.onclick=()=>{ir(+b.dataset.d);programar(15000)});
+['pointerdown','touchstart','wheel','keydown'].forEach(e=>u.addEventListener(e,()=>programar(15000),{passive:true}));
+u.addEventListener('scroll',()=>{clearTimeout(quieto);quieto=setTimeout(()=>{if(!ocupado)acomodar()},200)},{passive:true});
+acomodar();programar(5000)})();/*fin*/
 </script>
 </body>
 </html>
