@@ -176,13 +176,13 @@
 
 <section class="ficha" id="spos">
 <h2><img src="recursos/apps/spos.png" alt="" loading="lazy">13. SPOS Punto de venta</h2>
-<p>Esta sección aplica a la aplicación <strong>SPOS Punto de venta</strong> y complementa las secciones anteriores. Vigente desde el 2 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>SPOS Punto de venta</strong> y complementa las secciones anteriores. Vigente desde el 2 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Qué datos guarda:</strong> lo que capturas para operar tu negocio. Catálogo (productos, precios, categorías y códigos de barras; la app no guarda imágenes de los productos), ventas (tickets, partidas, formas de pago y totales), turnos y cajas (fondo de caja y conteo de efectivo de cada turno) y, si entras con correo y contraseña o con Google, tu correo y el identificador de tu cuenta. La app no guarda nombre ni datos de contacto de tus clientes.</li>
     <li><strong>Propuestas al catálogo compartido:</strong> Con una cuenta (no como invitado) puedes proponer un producto al catálogo compartido: se envían al servidor el código de barras, la descripción, la unidad y, si lo pones, un precio sugerido, asociados al identificador de tu cuenta. Las revisamos a mano; si se aprueba, las demás tiendas ven solo el código, la descripción, la unidad y el precio sugerido, nunca tu cuenta, tu correo ni el nombre de tu tienda.</li>
     <li><strong>Dónde se guardan:</strong> catálogo, ventas y turnos se guardan en tu aparato y también en el servidor (Firestore, de Google Firebase), dentro del espacio de tu cuenta, para que no se pierdan y puedas usar varios aparatos. Esto vale también si usas la app como invitado: tus datos se asocian a una identidad anónima del servidor. La configuración (preferencias de la tienda, impresión y báscula) y el logo de la tienda se guardan solo en tu aparato.</li>
     <li><strong>Cuenta:</strong> con correo y contraseña, la contraseña se envía a Firebase Authentication (Google), que la guarda y la verifica; la app no la guarda en tu aparato ni en la base de datos de la tienda. Con Google, la app recibe tu identificador de cuenta y tu correo, no tu contraseña de Google. También puedes usar la app como invitado, sin cuenta.</li>
-    <li><strong>Datos del invitado al cerrar sesión:</strong> Al cerrar sesión como invitado (necesitas conexión a Internet) se borran del servidor tu tienda y sus ventas, y los datos del aparato. Si quieres conservarlos, antes de cerrar sesión vincula tu sesión de invitado a una cuenta. Si desinstalas la app sin cerrar sesión, esos datos quedan en el servidor sin dueño: escríbenos a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a> si quieres que los borremos.</li>
+    <li><strong>Datos del invitado al cerrar sesión:</strong> Al cerrar sesión como invitado (necesitas conexión a Internet) se borran del servidor tu tienda y sus ventas, y los datos del aparato. Si quieres conservarlos, antes de cerrar sesión vincula tu sesión de invitado a una cuenta. Si desinstalas la app sin cerrar sesión, esos datos quedan en el servidor sin dueño: escríbenos a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a> si quieres que los borremos.</li>
     <li><strong>Compras:</strong> los planes de suscripción se compran y cobran a través de Google Play (Google Play Billing). La app no recibe ni guarda tus datos de pago; solo consulta a Google Play si tu suscripción está activa y guarda en tu cuenta el estado del plan (plan, vigencia, producto y el código de la compra). La verificación de las compras la hace un servidor (Cloud Functions de Firebase): con el código de la compra consulta a Google Play el estado de tu suscripción y guarda el resultado en tu cuenta.</li>
     <li><strong>Cámara:</strong> se usa para leer códigos de barras (esas imágenes no se guardan ni se envían) y, si tú lo pides, para fotografiar un ticket de compra.</li>
     <li><strong>Lectura de tickets de compra con inteligencia artificial:</strong> Con «Leer ticket» puedes tomar o elegir fotos del ticket de compra de tu proveedor para cargar sus productos al inventario. Las fotos se envían a nuestro servidor (Cloud Functions de Firebase), que las pasa a la API de Gemini, un servicio de inteligencia artificial de Google, para leer los renglones (descripción, cantidad, costo y código). Nuestro servidor no guarda las fotos; solo guarda en tu cuenta cuántas lecturas llevas y, si ganaste lecturas extra viendo anuncios, cuántas te quedan y cuántos anuncios viste ese día. En el aparato, las fotos que tomas con la app son temporales y se borran al terminar la revisión. Lo que lee la inteligencia artificial puede tener errores: revísalo antes de guardarlo.</li>
@@ -191,14 +191,14 @@
     <li><strong>Anuncios:</strong> con el plan Gratis la app muestra un banner de Google AdMob, un servicio de Google LLC, en Panel, Inventario e Historial (nunca mientras vendes o cobras), y en «Leer ticket», si ya usaste tus lecturas de prueba, te ofrece ver un anuncio con recompensa para ganar una lectura más. Para mostrarlos, medirlos y prevenir fraudes, el SDK de AdMob recopila y comparte con Google la dirección IP (con la que se estima la ubicación aproximada), las interacciones con la app y con los anuncios, información de diagnóstico e identificadores del dispositivo, como el ID de publicidad. Cuando terminas un anuncio con recompensa, Google avisa a nuestro servidor (Cloud Functions de Firebase) con el identificador de tu cuenta y el de esa vista, para sumarte la lectura; no recibimos otros datos del anuncio. Donde la ley lo exige, la app te pide el consentimiento antes de mostrar anuncios y puedes cambiarlo en Ajustes → Opciones de privacidad de anuncios. Con el plan Pro no se muestran anuncios. Más información: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">cómo usa Google los datos de las apps que usan sus servicios</a>.</li>
     <li><strong>Con quién se comparten:</strong> no vendemos tus datos. Con el plan Gratis, los anuncios los sirve Google AdMob (ver «Anuncios»). Tus datos se procesan en los servicios de Google necesarios para que la app funcione: Firebase (Authentication, Firestore y Cloud Functions, que verifica las compras con Google Play, lee los tickets de compra con la API de Gemini, suma las lecturas ganadas con anuncios y borra las cuentas que se eliminan), Google Play (incluido Google Play Billing) y, si entras con Google, Credential Manager y el inicio de sesión de Google.</li>
     <li><strong>Open Food Facts:</strong> Cuando la app busca un código de barras que no conoce puede consultarlo en Open Food Facts (openfoodfacts.org), un servicio ajeno a Google y a nosotros: la consulta lleva el código de barras y la versión de la app, y como toda conexión a Internet, tu dirección IP; no lleva tu cuenta, tu correo ni datos de tu tienda. La respuesta se guarda solo en tu aparato.</li>
-    <li><strong>Tus derechos:</strong> puedes pedir acceso, corrección o borrado de tus datos escribiendo a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</li>
+    <li><strong>Tus derechos:</strong> puedes pedir acceso, corrección o borrado de tus datos escribiendo a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</li>
     <li><strong>Eliminar tu cuenta:</strong> desde la app, en Ajustes › Cuenta › Eliminar cuenta, se borran tu cuenta y todos sus datos del servidor y del aparato; en el servidor solo queda el identificador interno de la cuenta (no tu correo ni tus datos) con la fecha del borrado, para que nadie pueda volver a escribir en ella. Si ya no tienes la app, sigue los pasos de <a href="https://jzkstudios.com.mx/spos-eliminar-cuenta.html">Eliminar tu cuenta de SPOS</a>. Las propuestas que hayas hecho al catálogo compartido no se borran: se conservan sin el identificador de tu cuenta, de forma anónima. La suscripción de Google Play no se cancela sola: cancélala en Google Play.</li>
 </ul>
 </section>
 
 <section class="ficha" id="sazonario">
 <h2><img src="recursos/apps/sazonario.png" alt="" loading="lazy">14. Sazonario</h2>
-<p>Esta sección aplica a la aplicación <strong>Sazonario</strong> y complementa las secciones anteriores. Vigente desde el 9 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Sazonario</strong> y complementa las secciones anteriores. Vigente desde el 9 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Tus recetas:</strong> los títulos, ingredientes, pasos, porciones, etiquetas, notas y favoritos que guardas se almacenan en tu teléfono y en nuestro servidor (Firestore, de Google Firebase), dentro del espacio de tu cuenta, para que funcionen sin conexión y se sincronicen. Otros usuarios no pueden verlas.</li>
     <li><strong>Tu lista de compras y tu inventario:</strong> la lista de compras y, si usas el inventario, tus artículos, sus existencias, lo que pagaste en cada compra con su fecha, tu historial de precios, la merma y el margen de ganancia se guardan en tu teléfono y en nuestro servidor (Firestore), dentro del espacio de tu cuenta. Otros usuarios no pueden verlos. Los usamos solo para calcular el costo de tus recetas y mantener tu inventario al día.</li>
@@ -210,14 +210,14 @@
     <li><strong>Seguridad:</strong> los datos viajan cifrados entre tu teléfono y el servidor. La app usa Firebase App Check con Play Integrity para comprobar que las solicitudes vienen de una copia legítima de la app, y las reglas del servidor solo permiten que cada cuenta lea y escriba sus propios datos.</li>
     <li><strong>Lo que no hacemos:</strong> la app no usa Google Analytics ni Crashlytics, no accede a tu ubicación precisa, tus contactos ni tu micrófono, y no vendemos tus datos.</li>
     <li><strong>Importar desde un enlace:</strong> la página de la receta se descarga directamente en tu teléfono; la dirección no se envía a nuestro servidor.</li>
-    <li><strong>Eliminar tu cuenta y tus datos:</strong> en la app, Ajustes → Eliminar cuenta y datos borra tus recetas, sus fotos, tu lista de compras, tu inventario, los contadores de tu plan y tu cuenta (necesitas conexión a internet). Sin la app, escribe a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a> desde el correo de tu cuenta de Google con el asunto «Eliminar cuenta de Sazonario» y la eliminaremos en un plazo máximo de 30 días. También puedes borrar una receta y su foto sin eliminar la cuenta. Eliminar la cuenta no cancela la suscripción: cancélala antes en Google Play. Podemos conservar el comprobante de compra el tiempo que exijan las obligaciones fiscales y la prevención de fraudes.</li>
+    <li><strong>Eliminar tu cuenta y tus datos:</strong> en la app, Ajustes → Eliminar cuenta y datos borra tus recetas, sus fotos, tu lista de compras, tu inventario, los contadores de tu plan y tu cuenta (necesitas conexión a internet). Sin la app, escribe a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a> desde el correo de tu cuenta de Google con el asunto «Eliminar cuenta de Sazonario» y la eliminaremos en un plazo máximo de 30 días. También puedes borrar una receta y su foto sin eliminar la cuenta. Eliminar la cuenta no cancela la suscripción: cancélala antes en Google Play. Podemos conservar el comprobante de compra el tiempo que exijan las obligaciones fiscales y la prevención de fraudes.</li>
     <li><strong>Menores de edad:</strong> Sazonario no está dirigida a menores de 13 años.</li>
 </ul>
 </section>
 
 <section class="ficha" id="cuantocobro">
 <h2>15. CuántoCobro</h2>
-<p>Esta sección aplica a la aplicación <strong>CuántoCobro</strong> y complementa las secciones anteriores. Vigente desde el 24 de noviembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>CuántoCobro</strong> y complementa las secciones anteriores. Vigente desde el 24 de noviembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Tus cotizaciones:</strong> los clientes, trabajos, materiales, precios, estados y totales que capturas se guardan solo en tu teléfono. No los recibimos nosotros ni terceros, y la app no pide que crees una cuenta.</li>
     <li><strong>Datos de tu negocio:</strong> el nombre, el teléfono, las condiciones y el logo que pones en «Mi negocio» se guardan solo en tu teléfono y aparecen en los PDF que tú generas.</li>
@@ -235,7 +235,7 @@
 
 <section class="ficha" id="calculadora-solar-aislada">
 <h2><img src="recursos/apps/solar.png" alt="" loading="lazy">16. Calculadora Solar Aislada</h2>
-<p>Esta sección aplica a la aplicación <strong>Calculadora Solar Aislada</strong> y complementa las secciones anteriores. Vigente desde el 26 de noviembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Calculadora Solar Aislada</strong> y complementa las secciones anteriores. Vigente desde el 26 de noviembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Tus cálculos:</strong> lo que escribes en las calculadoras (consumo, corrientes, longitudes, latitud) se queda en tu teléfono. No lo recibimos nosotros ni terceros, y la app no pide que crees una cuenta.</li>
     <li><strong>Latitud:</strong> la escribes tú a mano. La app no usa el GPS ni pide permiso de ubicación.</li>
@@ -253,7 +253,7 @@
 
 <section class="ficha" id="llaveexacta">
 <h2><img src="recursos/apps/llaveexacta.png" alt="" loading="lazy">17. LlaveExacta</h2>
-<p>Esta sección aplica a la aplicación <strong>LlaveExacta</strong> y complementa las secciones anteriores. Vigente desde el 26 de noviembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>LlaveExacta</strong> y complementa las secciones anteriores. Vigente desde el 26 de noviembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Tus medidas:</strong> lo que escribes en las herramientas (medidas de tuercas, valores de torque o presión, espesores, diámetros y pasos de rosca) se queda en tu teléfono. No lo recibimos nosotros ni terceros, y la app no pide que crees una cuenta.</li>
     <li><strong>Favoritos y ajustes:</strong> las roscas y calibres que marcas, y los ajustes (modo guantes, pantalla siempre encendida), se guardan solo en tu teléfono.</li>
@@ -269,7 +269,7 @@
 
 <section class="ficha" id="revisacel">
 <h2><img src="recursos/apps/revisacel.png" alt="" loading="lazy">18. Revisacel</h2>
-<p>Esta sección aplica a la aplicación <strong>Revisacel</strong> y complementa las secciones anteriores. Vigente desde el 30 de noviembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Revisacel</strong> y complementa las secciones anteriores. Vigente desde el 30 de noviembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Micrófono:</strong> el sonómetro y el paso del micrófono de la revisión usan el micrófono solo mientras su pantalla está abierta y solo si le das permiso. El sonido se analiza en el momento para calcular el nivel: no se graba, no se guarda y no sale del teléfono. Puedes quitar el permiso cuando quieras en los Ajustes de Android; el resto de la app sigue funcionando.</li>
     <li><strong>Sensores:</strong> la luz, el acelerómetro, la gravedad y el campo magnético se leen en el teléfono para mostrar la lectura y no se envían a ningún lado. La app no usa el GPS ni pide permiso de ubicación.</li>
@@ -288,7 +288,7 @@
 
 <section class="ficha" id="sabiondo">
 <h2><img src="recursos/apps/sabiondo.png" alt="" loading="lazy">19. Sabiondo</h2>
-<p>Esta sección aplica a la aplicación <strong>Sabiondo</strong> y complementa las secciones anteriores. Vigente desde el 7 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Sabiondo</strong> y complementa las secciones anteriores. Vigente desde el 7 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Sin cuentas ni servidores nuestros:</strong> Sabiondo no pide que crees una cuenta. La partida ocurre dentro de tu red Wi-Fi: el teléfono, tablet o tele de quien presenta hace de anfitrión y los jugadores entran desde el navegador de su propio teléfono, sin instalar nada. No operamos ningún servidor que reciba cuestionarios, apodos, respuestas ni marcadores.</li>
     <li><strong>Apodos y respuestas:</strong> el apodo que escribe cada jugador y sus respuestas viajan solo por la red local hasta el aparato de quien presenta, y se usan para mostrar el marcador al grupo. No los recibimos nosotros ni terceros. No hay chat.</li>
@@ -307,7 +307,7 @@
 
 <section class="ficha" id="jolgorio">
 <h2>20. Jolgorio</h2>
-<p>Esta sección aplica a la aplicación <strong>Jolgorio</strong> y complementa las secciones anteriores. Vigente desde el 9 de diciembre de 2026; actualizada el 10 de diciembre de 2026 para incluir Firebase Analytics y Crashlytics. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Jolgorio</strong> y complementa las secciones anteriores. Vigente desde el 9 de diciembre de 2026; actualizada el 10 de diciembre de 2026 para incluir Firebase Analytics y Crashlytics. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Sin cuentas ni servidores nuestros:</strong> Jolgorio no pide que crees una cuenta. La partida ocurre dentro de tu red Wi-Fi: el teléfono de quien organiza hace de anfitrión y los jugadores entran desde el navegador de su propio teléfono, sin instalar nada. No operamos ningún servidor que reciba nombres, respuestas, dibujos ni marcadores; las estadísticas y los informes de fallos de los puntos siguientes van a Google Firebase y nunca llevan ese contenido.</li>
     <li><strong>Estadísticas de uso (Firebase Analytics):</strong> para saber qué mejorar, la app del teléfono anfitrión envía a Google Analytics para Firebase, un servicio de Google LLC, eventos de uso sin contenido de la partida: que se abrió una sala, qué juego se eligió, cuántos jugadores hubo, cuánto duró, si terminó en el podio o se dejó a medias, cuántas reconexiones hubo, el uso de «Otra vez», de la tarjeta roja, de las expulsiones, del filtro familiar y de los paquetes caseros (crear, enviar, recibir y sus errores), los anuncios mostrados o recompensados, Noche Pro, la proyección a la tele y los cortes de conexión. Cada evento lleva solo valores de una lista cerrada o números (por ejemplo, «portadas» o «6 jugadores»); nunca nombres, respuestas, titulares, dibujos, códigos de sala ni direcciones de la red local. Firebase añade además, como cualquier app que lo usa, un identificador de instancia de la app, el modelo y la versión del aparato, el idioma y el país aproximado. Los navegadores de los jugadores y la tele no envían estadísticas.</li>
@@ -329,7 +329,7 @@
 
 <section class="ficha" id="carnetpeludo">
 <h2>21. CarnetPeludo</h2>
-<p>Esta sección aplica a la aplicación <strong>CarnetPeludo</strong> y a las páginas de <code>carnetpeludo.web.app</code>, y complementa las secciones anteriores. Vigente desde el 15 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>CarnetPeludo</strong> y a las páginas de <code>carnetpeludo.web.app</code>, y complementa las secciones anteriores. Vigente desde el 15 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Cuenta:</strong> guardamos tu nombre, tu correo y el identificador de tu cuenta (Firebase Authentication, de Google). Si entras con Google no recibimos tu contraseña.</li>
     <li><strong>Tus mascotas:</strong> guardamos en nuestro servidor (Google Firebase) los datos que capturas: nombre, especie, raza, sexo, fecha de nacimiento, foto, folio oficial, microchip, señas, peso, esterilización, si lleva rastreador, y su cartilla de vacunas, desparasitaciones, citas y notas.</li>
@@ -340,23 +340,23 @@
     <li><strong>Compartir:</strong> las personas a las que des acceso a una mascota ven su cartilla, y la editan si lo permites. Guardamos qué cuentas tienen acceso.</li>
     <li><strong>Suscripción:</strong> Premium se compra y se cobra por Google Play; no recibimos los datos de tu tarjeta. RevenueCat procesa el historial de compras asociado al identificador de tu cuenta, y guardamos hasta cuándo está vigente tu plan.</li>
     <li><strong>Lo que no hacemos:</strong> la app no muestra anuncios, no usa Google Analytics ni Crashlytics, no pide acceso a tu ubicación, contactos ni micrófono, y no vendemos tus datos.</li>
-    <li><strong>Eliminar tu cuenta y tus datos:</strong> en la app, «Mi cuenta» → «Borrar mi cuenta» borra tu perfil, tus mascotas con su cartilla, fotos, página pública y escaneos, tus invitaciones y tus dispositivos. Sin la app, escribe a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a> desde el correo de tu cuenta y la borraremos en un plazo máximo de 30 días. Se conserva, sin tu nombre ni tu correo, un identificador interno en los registros que escribiste en mascotas de otras personas y en la marca que impide reutilizar el identificador de una mascota borrada. Google Play y RevenueCat conservan el historial de compras según sus políticas. Borrar la cuenta no cancela la suscripción: cancélala antes en Google Play.</li>
-    <li><strong>Tus derechos:</strong> puedes pedir acceso, corrección, cancelación u oposición al uso de tus datos escribiendo a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</li>
+    <li><strong>Eliminar tu cuenta y tus datos:</strong> en la app, «Mi cuenta» → «Borrar mi cuenta» borra tu perfil, tus mascotas con su cartilla, fotos, página pública y escaneos, tus invitaciones y tus dispositivos. Sin la app, escribe a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a> desde el correo de tu cuenta y la borraremos en un plazo máximo de 30 días. Se conserva, sin tu nombre ni tu correo, un identificador interno en los registros que escribiste en mascotas de otras personas y en la marca que impide reutilizar el identificador de una mascota borrada. Google Play y RevenueCat conservan el historial de compras según sus políticas. Borrar la cuenta no cancela la suscripción: cancélala antes en Google Play.</li>
+    <li><strong>Tus derechos:</strong> puedes pedir acceso, corrección, cancelación u oposición al uso de tus datos escribiendo a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</li>
     <li><strong>Menores de edad:</strong> CarnetPeludo está pensada para personas adultas.</li>
 </ul>
 </section>
 
 <section class="ficha" id="culebron">
 <h2>22. Culebrón</h2>
-<p>Esta sección aplica a la aplicación <strong>Culebrón</strong> y a su versión web, y complementa las secciones anteriores. Vigente desde el 15 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Culebrón</strong> y a su versión web, y complementa las secciones anteriores. Vigente desde el 15 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Sin cuentas:</strong> Culebrón no pide que crees una cuenta, ni a quien organiza ni a quien juega. Los jugadores entran desde el navegador de su teléfono con un PIN o un código QR, sin instalar nada.</li>
     <li><strong>Partidas en tu Wi-Fi:</strong> si la sala se abre «En este Wi-Fi», la partida ocurre dentro de tu red local: los apodos, los movimientos, las respuestas y el marcador viajan solo hasta el aparato de quien organiza y no los recibimos nosotros. Para que los demás la encuentren, ese aparato anuncia en la red local el nombre de la sala y su PIN mientras está abierta.</li>
     <li><strong>Partidas por internet:</strong> si la sala se abre «Por internet», la partida pasa por nuestro servidor, alojado en Oracle Cloud en México. El servidor recibe el apodo y la serpiente de cada jugador, sus movimientos y respuestas, el nombre de la sala y las preguntas propias que el anfitrión decida usar. Todo eso vive solo en la memoria del servidor y se borra al cerrarse la sala. No hay chat.</li>
     <li><strong>Sala global:</strong> es una sala por internet siempre abierta, a la que entra cualquiera sin PIN. Los desconocidos que estén en ella ven tu apodo, tu serpiente y tus puntos, así que no uses tu nombre completo. Algunas serpientes las maneja el propio juego. Tu apodo y tus puntos viven solo en la memoria del servidor y se borran unos segundos después de que sales, salvo que alguien reporte tu apodo.</li>
-    <li><strong>Apodos reportados:</strong> cualquiera que juegue en la sala global puede reportar un apodo ofensivo. Guardamos en el servidor el apodo, cuántos reportes lleva y la fecha del último, para revisarlos; no guardamos quién lo reportó ni quién lo usaba. Si lo reportan varias personas deja de mostrarse y no se puede volver a usar en esa sala. Los reportes se borran a los 30 días, salvo los apodos que bloqueamos o permitimos a mano. Para pedir que revisemos uno, escribe a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</li>
+    <li><strong>Apodos reportados:</strong> cualquiera que juegue en la sala global puede reportar un apodo ofensivo. Guardamos en el servidor el apodo, cuántos reportes lleva y la fecha del último, para revisarlos; no guardamos quién lo reportó ni quién lo usaba. Si lo reportan varias personas deja de mostrarse y no se puede volver a usar en esa sala. Los reportes se borran a los 30 días, salvo los apodos que bloqueamos o permitimos a mano. Para pedir que revisemos uno, escribe a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</li>
     <li><strong>Dirección IP:</strong> como cualquier servicio en internet, nuestro servidor recibe la dirección IP de quien se conecta. La usa en el momento, convertida en una huella que cambia cada vez que el servidor arranca, para limitar abusos y para enseñarte las salas abiertas desde tu misma red. No la guardamos en disco ni llevamos un registro de visitas.</li>
-    <li><strong>Pandillas:</strong> si el anfitrión crea una pandilla, guardamos en el servidor el nombre de la pandilla, su código y, por cada apodo que juega con ella, sus puntos, partidas y partidas ganadas. Cualquiera que tenga el código puede ver esa tabla, así que usa apodos y no nombres completos. Una pandilla sin partidas durante 180 días se borra sola. Para borrarla antes, escribe a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a> con su código.</li>
+    <li><strong>Pandillas:</strong> si el anfitrión crea una pandilla, guardamos en el servidor el nombre de la pandilla, su código y, por cada apodo que juega con ella, sus puntos, partidas y partidas ganadas. Cualquiera que tenga el código puede ver esa tabla, así que usa apodos y no nombres completos. Una pandilla sin partidas durante 180 días se borra sola. Para borrarla antes, escribe a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a> con su código.</li>
     <li><strong>Lo que se guarda en cada aparato:</strong> el navegador o la app guardan el apodo y la serpiente que elegiste, los apodos que pediste no ver, tus ajustes y una clave aleatoria para que puedas volver a la misma partida si se corta la conexión; en el aparato del anfitrión, también las reglas de la última sala, su pandilla y sus preguntas propias. No usamos cookies de publicidad.</li>
     <li><strong>Ver en la tele:</strong> si usas Google Cast (un servicio de Google LLC), la tele recibe lo que se ve de la partida: apodos, marcador y preguntas. La tele carga la página del receptor desde GitHub Pages y el componente de Cast desde servidores de Google, que como cualquier sitio web reciben la dirección IP de la tele. También puedes abrir la partida en la app o en el navegador de la tele.</li>
     <li><strong>Compras:</strong> los mundos de paga y Culebrón Pro los cobra Google Play; no recibimos tu nombre ni tus datos de pago. Para activar lo que compraste en una sala por internet, la app manda al servidor el comprobante firmado por Google Play, que incluye el número de pedido y el producto; el servidor lo comprueba en el momento y no lo guarda. Puedes cancelar Pro cuando quieras desde Google Play.</li>
@@ -370,7 +370,7 @@
 
 <section class="ficha" id="buril">
 <h2>23. Buril Láser</h2>
-<p>Esta sección aplica a la aplicación <strong>Buril Láser</strong> y complementa las secciones anteriores. Vigente desde el 17 de diciembre de 2026; actualizada el 18 de diciembre de 2026: la clave para la computadora la lleva ahora un servicio nuestro, y los anuncios incluyen una franja además del video. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Buril Láser</strong> y complementa las secciones anteriores. Vigente desde el 17 de diciembre de 2026; actualizada el 18 de diciembre de 2026: la clave para la computadora la lleva ahora un servicio nuestro, y los anuncios incluyen una franja además del video. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Tus trabajos:</strong> los dibujos, fotos, tipografías, recetas, retazos, ajustes de tus máquinas y el registro de tus cortes se guardan solo en tu teléfono. No los recibimos nosotros ni terceros, y la app no pide que crees una cuenta.</li>
     <li><strong>Conexión con tu láser:</strong> la app se comunica directamente con tu máquina por cable USB o por tu red. Le manda las órdenes de movimiento y de potencia, y lee su estado. Por la red viajan sin cifrar, como lo piden estas máquinas, así que usa una red de confianza. No pasan por ningún servidor nuestro.</li>
@@ -391,7 +391,7 @@
 
 <section class="ficha" id="dadivoso">
 <h2>24. Dadivoso</h2>
-<p>Esta sección aplica a la aplicación <strong>Dadivoso</strong> y complementa las secciones anteriores. Dadivoso es un juego de tableros para jugar en familia: tu teléfono organiza la partida, la tele muestra el tablero y los demás entran desde el navegador de su celular. Vigente desde el 18 de diciembre de 2026. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>Dadivoso</strong> y complementa las secciones anteriores. Dadivoso es un juego de tableros para jugar en familia: tu teléfono organiza la partida, la tele muestra el tablero y los demás entran desde el navegador de su celular. Vigente desde el 18 de diciembre de 2026. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Sin cuentas:</strong> Dadivoso no pide que crees una cuenta, ni a quien organiza ni a quien juega.</li>
     <li><strong>Lo que se guarda en tu teléfono:</strong> tus tableros (los que creas y los que recibes), la partida en curso para poder continuarla y las compras ya verificadas con Google Play. No lo subimos a ningún servidor nuestro. Tus tableros y el borrador del tablero que estás editando sí pueden entrar en la copia de seguridad de Android de tu cuenta de Google y volver al reinstalar la app o al cambiar de teléfono. La partida en curso, las compras verificadas y tu respuesta sobre las estadísticas no entran en esa copia.</li>
@@ -418,7 +418,7 @@
 
 <section class="ficha" id="gymapp">
 <h2><img src="recursos/apps/gymapp.png" alt="" loading="lazy">25. GymApp</h2>
-<p>Esta sección aplica a la aplicación <strong>GymApp</strong> (<code>com.copypaste.jzk.gymapp</code>), una app de rutinas de ejercicio, y complementa las secciones anteriores. Contacto: <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</p>
+<p>Esta sección aplica a la aplicación <strong>GymApp</strong> (<code>com.copypaste.jzk.gymapp</code>), una app de rutinas de ejercicio, y complementa las secciones anteriores. Contacto: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</p>
 <ul>
     <li><strong>Cuenta:</strong> usamos tu correo electrónico para entrar, recuperar la contraseña y mostrarlo en tu perfil (Firebase Authentication, de Google), y un identificador de usuario opaco que asigna Firebase.</li>
     <li><strong>Perfil:</strong> guardamos tu nombre y, si la subes, tu foto de perfil (Firebase Storage). La foto no se comparte con otras personas.</li>
@@ -431,7 +431,7 @@
     <li><strong>Con quién se comparten:</strong> no vendemos tus datos. Los procesan, como encargados del tratamiento, Google Firebase (Authentication, Firestore, Storage, Crashlytics y Analytics), Google AdMob y Google Play. Con otras personas solo se comparte lo que tú publiques en la comunidad.</li>
     <li><strong>Seguridad:</strong> la comunicación con Firebase, AdMob y Google Play va cifrada (HTTPS/TLS), y las reglas de acceso de la base de datos impiden que una persona lea o modifique los datos privados de otra.</li>
     <li><strong>Eliminar tu cuenta y tus datos:</strong> desde la app (Inicio → ícono de perfil → Eliminar cuenta) o por correo. Los pasos, y qué se borra y qué se conserva, están en la <a href="https://gymapp-fa0c3.web.app/eliminar-cuenta.html">página de eliminación de cuenta</a>.</li>
-    <li><strong>Tus derechos:</strong> puedes cambiar tu nombre, tu foto y tus rutinas desde la app, y pedir acceso, corrección o eliminación de tus datos escribiendo a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</li>
+    <li><strong>Tus derechos:</strong> puedes cambiar tu nombre, tu foto y tus rutinas desde la app, y pedir acceso, corrección o eliminación de tus datos escribiendo a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</li>
     <li><strong>Menores de edad:</strong> GymApp no está dirigida a menores de 13 años y no recoge datos de ellos de forma consciente.</li>
 </ul>
 </section>
@@ -452,7 +452,7 @@
     <li><strong>Para qué:</strong> Para prestar el servicio: identificarte, acreditar y canjear puntos, gestionar pedidos entre clientes y negocios, enviarte notificaciones sobre tu actividad y mantener la app estable y segura. No vendemos tus datos ni los usamos para publicidad.</li>
     <li><strong>Dónde se guardan:</strong> En Firebase (Google Cloud), con reglas de acceso: solo tú ves tu perfil y tu saldo de referidos; el negocio al que te unes ve tu membresía, tus puntos, tus acreditaciones, tus pedidos y tus canjes en ese negocio; quien te invitó solo ve si su invitación sigue pendiente o ya se completó; ningún otro usuario ve nada tuyo.</li>
     <li><strong>Conservación y borrado:</strong> Mientras tengas cuenta. Al eliminarla (desde la app o por solicitud) se borran tu perfil, tus membresías, tus puntos, tus dispositivos registrados y tu usuario; los pedidos, acreditaciones y canjes se conservan como registro contable del negocio sin tu identidad ni tus datos de entrega; los registros de invitaciones ya completadas se conservan sin tu identidad. Los comprobantes de compra del plan Pro se conservan mientras exista el negocio, como registro de su suscripción. Los pasos están en <a href="https://barrigo-13518.web.app/eliminar-cuenta">Eliminar tu cuenta de BarriGO</a>.</li>
-    <li><strong>Tus derechos:</strong> Puedes acceder, corregir o eliminar tus datos escribiendo a <a href="mailto:jzkstudio8@gmail.com">jzkstudio8@gmail.com</a>.</li>
+    <li><strong>Tus derechos:</strong> Puedes acceder, corregir o eliminar tus datos escribiendo a <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>.</li>
     <li><strong>Menores:</strong> BarriGO no está dirigida a menores de 18 años.</li>
 </ul>
 </section>
@@ -462,7 +462,7 @@
 <p>Si tienes alguna pregunta o sugerencia sobre nuestra Política de Privacidad, no dudes en contactarnos:</p>
 <div class="caja-contacto">
     <strong>Jzk Studios</strong><br>
-    Correo electrónico: <a href="mailto:jzkstudio8@gmail.com">JzkStudio8@gmail.com</a>
+    Correo electrónico: <a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a>
 </section>
 
 </article>
