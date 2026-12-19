@@ -130,12 +130,13 @@ document.querySelectorAll('.rejilla li').forEach(li=>li.hidden=b.dataset.f!=='to
 const u=document.querySelector('.carrusel .tiempo');if(!u)return;
 const paso=()=>u.children[0].getBoundingClientRect().width+parseFloat(getComputedStyle(u).columnGap||0);
 let ocupado=false,reloj,quieto;
+const mover=f=>{const r=u.children[4],a=r.getBoundingClientRect().left;f();u.scrollLeft+=r.getBoundingClientRect().left-a};
 const acomodar=()=>{const p=paso();
-if(u.scrollLeft+u.clientWidth>=u.scrollWidth-p/2){u.append(u.firstElementChild);u.scrollLeft-=p}
-else if(u.scrollLeft<p/2){u.prepend(u.lastElementChild);u.scrollLeft+=p}};
+if(u.scrollLeft+u.clientWidth>=u.scrollWidth-p/2){mover(()=>u.append(u.firstElementChild))}
+else if(u.scrollLeft<p/2){mover(()=>u.prepend(u.lastElementChild))}};
 const ir=d=>{if(ocupado)return;ocupado=true;const p=paso();u.style.scrollSnapType='none';
-if(d<0&&u.scrollLeft<p){u.prepend(u.lastElementChild);u.scrollLeft+=p}
-if(d>0&&u.scrollLeft+u.clientWidth>u.scrollWidth-p-1){u.append(u.firstElementChild);u.scrollLeft-=p}
+if(d<0&&u.scrollLeft<p){mover(()=>u.prepend(u.lastElementChild))}
+if(d>0&&u.scrollLeft+u.clientWidth>u.scrollWidth-p-1){mover(()=>u.append(u.firstElementChild))}
 u.scrollBy({left:d*p,behavior:'smooth'});
 setTimeout(()=>{u.style.scrollSnapType='';ocupado=false;acomodar()},700)};
 const programar=ms=>{clearTimeout(reloj);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
