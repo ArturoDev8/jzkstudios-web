@@ -240,3 +240,12 @@ footer.sitio .base{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:spac
 .flotante dt{color:var(--tinta)}
 .flotante dd{margin:0;font-weight:500;text-align:right}
 .app-portada .guia{color:#fff;opacity:.92}
+.vistas .captura{border-radius:22px;overflow:hidden;border:6px solid var(--noche);background:var(--noche);margin-bottom:16px}
+.vistas .captura img{display:block;width:100%;height:auto}
+.carrusel .tiempo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.carrusel .tiempo::-webkit-scrollbar{display:none}
+.carrusel .tiempo li{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start}
+.flechas{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.flechas button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--noche);background:#fff;color:var(--noche);font-size:1.2rem;cursor:pointer}
+.flechas button:hover{background:var(--noche);color:#fff}
+@media(max-width:900px){.carrusel .tiempo li{flex-basis:86%}}
