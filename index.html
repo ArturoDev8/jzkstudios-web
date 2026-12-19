@@ -18,75 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos/sitio.css">
 <style>
-:root{--noche:#2B1A3A;--uva:#451F55;--luna:#F5B700;--lila:#8E7BA3;--niebla:#F5F2F8;--bruma:#CFC4DA;--tinta:#5E4A70}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--niebla);color:var(--noche);font:400 1.0625rem/1.6 'IBM Plex Sans',system-ui,sans-serif}
-h1,h2,h3{font-family:'Bricolage Grotesque','IBM Plex Sans',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(2.1rem,5vw,3.5rem)}
-p{margin:0}
-a{color:inherit}
-img,svg{display:block}
-:focus-visible{outline:3px solid var(--luna);outline-offset:3px;border-radius:4px}
-.ancho{max-width:1160px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
-.noche{background:var(--noche);color:#fff}
-.noche :is(.guia,.nota){color:var(--bruma)}
-.guia{color:var(--tinta);font-size:1.1875rem;max-width:36em;margin-top:1.1rem}
-section{padding-block:clamp(72px,11vw,136px)}
-
-header .ancho{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:24px}
-header img{height:44px;width:auto}
-nav{display:flex;gap:28px}
-nav a{text-decoration:none;padding-block:10px}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
-
-.portada{padding-block:clamp(32px,6vw,72px) clamp(80px,11vw,136px)}
-.portada .ancho{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
-h1{font-size:clamp(2.9rem,7.4vw,5.6rem);line-height:.98}
-.portada svg{width:100%;height:auto;overflow:visible}
-.puertas{display:flex;flex-wrap:wrap;gap:14px;margin-top:2.4rem}
-.boton{display:inline-block;padding:15px 24px;border-radius:12px;font-weight:500;text-decoration:none;border:1.5px solid transparent;transition:background-color .15s}
-.boton.lleno{background:var(--luna);color:var(--noche)}
-.boton.lleno:hover{background:#FFCB2E}
-.boton.linea{border-color:var(--lila);color:#fff}
-.boton.linea:hover{background:var(--uva)}
-
-.cambios{list-style:none;margin:clamp(40px,6vw,72px) 0 0;padding:0;border-top:1.5px solid var(--noche)}
-.cambios li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 8.5rem;gap:8px 40px;align-items:baseline;padding-block:28px;border-bottom:1px solid var(--bruma)}
-.antes{color:var(--tinta)}
-.despues{font:700 clamp(1.35rem,2.5vw,1.8rem)/1.18 'Bricolage Grotesque',sans-serif;letter-spacing:-.015em;color:var(--uva)}
-.cambios a{white-space:nowrap;justify-self:end;text-underline-offset:5px}
-
-.etapas{list-style:none;margin:clamp(40px,6vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
-.etapas h3{font-size:1.65rem;margin-bottom:.6rem}
-.etapas li{border-top:1.5px solid var(--lila);padding-top:22px}
-
-.familia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:20px 40px;padding-block:36px;border-top:1.5px solid var(--noche)}
-.familia:first-of-type{margin-top:clamp(40px,6vw,72px)}
-.familia h3{font-size:1.4rem;line-height:1.15}
-.apps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:8px 24px}
-.apps a{display:flex;gap:16px;align-items:center;padding:12px;margin:-4px -12px;border-radius:16px;text-decoration:none;transition:background-color .15s}
-.apps a:hover{background:#fff}
-.apps img{width:60px;height:60px;border-radius:14px;flex:none;background:#fff}
-.apps b{display:block;font-weight:500;line-height:1.3}
-.apps span span{display:block;color:var(--tinta);font-size:1rem;line-height:1.4;margin-top:2px}
-
-.contacto .boton{margin-top:2.2rem}
-.nota{margin-top:1rem}
-footer{border-top:1px solid var(--uva)}
-footer .ancho{display:flex;flex-wrap:wrap;gap:12px 32px;padding-block:28px;color:var(--bruma)}
-footer span{margin-right:auto}
-
-@media(max-width:820px){
-.portada .ancho{grid-template-columns:minmax(0,1fr)}
-.portada svg{max-width:250px;order:-1}
-.cambios li,.familia{grid-template-columns:minmax(0,1fr)}
-.cambios a{justify-self:start}
-.etapas{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:480px){header img{height:36px}nav{gap:18px}nav a.opcional{display:none}.boton{width:100%;text-align:center}}
-
 @media(prefers-reduced-motion:no-preference){
 .luna,.tronco,.copa>*{transform-box:view-box;animation:crecer .7s cubic-bezier(.2,.8,.2,1) both}
 .luna{transform-origin:48px 50px;animation-name:salir}
@@ -100,86 +33,90 @@ footer span{margin-right:auto}
 </style>
 </head>
 <body>
-<div class="noche">
-<header><div class="ancho">
+<header class="sitio"><div class="ancho">
 <a href="#inicio"><img src="recursos/logo-color-fondo-oscuro.svg" alt="Jzk Studios"></a>
-<nav aria-label="Principal"><a class="opcional" href="#a-la-medida">A la medida</a><a href="#apps">Apps</a><a href="#contacto">Contacto</a></nav>
+<nav aria-label="Principal"><a href="#apps">Apps</a><a href="#a-la-medida">A la medida</a><a href="jzkstudios-privacy.html">Privacidad</a><a class="llamada" href="#contacto">Contacto</a></nav>
 </div></header>
+
 <main id="inicio">
-<div class="portada"><div class="ancho">
+<div class="noche portada"><div class="ancho">
 <div>
 <h1>Software que resuelve de raíz.</h1>
 <p class="guia">Desarrollamos software a la medida para negocios y publicamos nuestras propias apps. Hecho en México.</p>
-<div class="puertas"><a class="boton lleno" href="#a-la-medida">Quiero software para mi negocio</a><a class="boton linea" href="#apps">Ver nuestras apps</a></div>
+<div class="puertas"><a class="boton lleno" href="#a-la-medida">Quiero software para mi negocio →</a><a class="boton linea" href="#apps" style="color:#fff">Ver nuestras apps</a></div>
 </div>
-<svg viewBox="4 6 85.1 88" role="img" aria-label="Un árbol que crece desde la luna">
+<svg viewBox="4 6 85.1 88" role="img" aria-label="Un árbol que crece desde la luna" style="overflow:visible">
 <path class="luna" fill="#F5B700" d="M55.3 6.7A44 44 0 1 0 89.1 65.7A36 36 0 1 1 55.3 6.7Z"/>
 <g fill="#fff"><path class="tronco" d="M58.5 48H65.5V67Q65.5 75 71.5 76.7Q62 81.5 52.5 76.7Q58.5 75 58.5 67Z"/>
 <g class="copa"><rect style="--n:0" x="50.5" y="38" width="23" height="12"/><circle style="--n:1" cx="50.5" cy="40" r="10"/><circle style="--n:2" cx="73.5" cy="40" r="10"/><circle style="--n:3" cx="62" cy="31" r="14"/></g></g>
 </svg>
 </div></div>
-</main>
-</div>
 
 <section id="a-la-medida"><div class="ancho">
 <h2>Dinos qué te quita tiempo.</h2>
 <p class="guia">Lo convertimos en software a la medida de tu negocio. Así se ve en apps que ya publicamos:</p>
-<ul class="cambios">
-<li><span class="antes">Anotas las ventas en una libreta.</span><span class="despues">Cobras, llevas tu inventario y cierras caja desde el celular.</span><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.spos_puntodeventa">Ver SPOS</a></li>
-<li><span class="antes">Sellas tarjetitas de cartón.</span><span class="despues">Tus clientes juntan sellos y te piden desde su teléfono.</span><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.barrigo">Ver BarriGO</a></li>
-<li><span class="antes">Buscas la medida en una tabla impresa.</span><span class="despues">Escribes el dato y sabes qué llave le queda.</span><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.llaveexacta">Ver LlaveExacta</a></li>
+<ul class="tiempo">
+<li><img src="recursos/apps/spos.png" alt="" loading="lazy"><h3>Ventas en libreta</h3><p class="antes"><b>Antes</b>Anotas las ventas en una libreta.</p><p class="despues"><b>Después</b>Cobras, llevas tu inventario y cierras caja desde el celular.</p><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.spos_puntodeventa">Ver SPOS →</a></li>
+<li><img src="recursos/apps/barrigo.png" alt="" loading="lazy"><h3>Tarjetitas de cartón</h3><p class="antes"><b>Antes</b>Sellas tarjetitas de cartón.</p><p class="despues"><b>Después</b>Tus clientes juntan sellos y te piden desde su teléfono.</p><a href="barrigo.html">Ver BarriGO →</a></li>
+<li><img src="recursos/apps/llaveexacta.png" alt="" loading="lazy"><h3>Tablas impresas</h3><p class="antes"><b>Antes</b>Buscas la medida en una tabla impresa.</p><p class="despues"><b>Después</b>Escribes el dato y sabes qué llave le queda.</p><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.llaveexacta">Ver LlaveExacta →</a></li>
 </ul>
 </div></section>
 
 <section class="noche"><div class="ancho">
 <h2>Juntos, de Zero a K.</h2>
 <p class="guia">Eso significa Jzk para nosotros. K es mil: empezamos contigo desde cero y seguimos mientras creces.</p>
-<ol class="etapas">
-<li><h3>Boot</h3><p class="nota" style="margin:0">Platicamos, entendemos el problema y te enseñamos un primer prototipo.</p></li>
-<li><h3>Versión 1</h3><p class="nota" style="margin:0">Construimos lo indispensable para que empieces a usarlo.</p></li>
-<li><h3>De ahí a K</h3><p class="nota" style="margin:0">Lo vamos mejorando con lo que aprendes al usarlo todos los días.</p></li>
+<ol class="etapas cajas">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Boot</h3><p class="nota">Platicamos, entendemos el problema y te enseñamos un primer prototipo.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"/></svg><h3>Versión 1</h3><p class="nota">Construimos lo indispensable para que empieces a usarlo.</p></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>De ahí a K</h3><p class="nota">Lo vamos mejorando con lo que aprendes al usarlo todos los días.</p></li>
 </ol>
 </div></section>
 
 <section id="apps"><div class="ancho">
 <h2>Nuestras apps</h2>
 <p class="guia">Catorce apps publicadas en Google Play, cada una para un problema concreto.</p>
-
-<div class="familia"><h3>Para tu negocio o tu grupo</h3><ul class="apps">
-<li><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.spos_puntodeventa"><img src="recursos/apps/spos.png" alt="" loading="lazy"><span><b>SPOS Punto de venta</b><span>Cobra, controla tu inventario y cierra caja.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.barrigo"><img src="recursos/apps/barrigo.png" alt="" loading="lazy"><span><b>BarriGO</b><span>Sellos, recompensas y pedidos en tu barrio.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.copypaste.tareapp"><img src="recursos/apps/tareapp.png" alt="" loading="lazy"><span><b>TareApp</b><span>Tareas y avisos para tus alumnos.</span></span></a></li>
-</ul></div>
-
-<div class="familia"><h3>Para el taller y la técnica</h3><ul class="apps">
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.llaveexacta"><img src="recursos/apps/llaveexacta.png" alt="" loading="lazy"><span><b>LlaveExacta</b><span>Qué llave le queda, torque y roscas.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.solaraislada"><img src="recursos/apps/solar.png" alt="" loading="lazy"><span><b>Calculadora Solar Aislada</b><span>Baterías, paneles, cable e inversor.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.revisacel"><img src="recursos/apps/revisacel.png" alt="" loading="lazy"><span><b>Revisacel</b><span>Revisa un teléfono usado en 2 minutos.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.routerbridge"><img src="recursos/apps/routerbridge.png" alt="" loading="lazy"><span><b>Router Bridge Tool</b><span>Activa el modo bridge en tu módem Huawei.</span></span></a></li>
-</ul></div>
-
-<div class="familia"><h3>Para tu día a día</h3><ul class="apps">
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.sazonario"><img src="recursos/apps/sazonario.png" alt="" loading="lazy"><span><b>Sazonario</b><span>Escanea tus recetas y ajusta las porciones.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.gasapp"><img src="recursos/apps/gasapp.png" alt="" loading="lazy"><span><b>GasApp</b><span>Encuentra el mejor precio de gasolina cerca.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.gymapp"><img src="recursos/apps/gymapp.png" alt="" loading="lazy"><span><b>GymApp</b><span>Arma tus rutinas y mide tu progreso.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.notbluetoothlag"><img src="recursos/apps/nolag.png" alt="" loading="lazy"><span><b>No Lag Bluetooth Sound</b><span>Evita que se corte el inicio del audio.</span></span></a></li>
-</ul></div>
-
-<div class="familia"><h3>Para jugar juntos</h3><ul class="apps">
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.sabiondo"><img src="recursos/apps/sabiondo.png" alt="" loading="lazy"><span><b>Sabiondo</b><span>Quiz en vivo: cada quien juega desde su celular.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.mibarajaloteriamexicana"><img src="recursos/apps/loteria.png" alt="" loading="lazy"><span><b>Mi Lotería Mexicana</b><span>Lotería con tu familia y tus amigos.</span></span></a></li>
-<li><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.adivinapp"><img src="recursos/apps/adivinapp.png" alt="" loading="lazy"><span><b>Adivinapp</b><span>Adivinanzas para jugar en fiestas.</span></span></a></li>
-</ul></div>
+<div class="filtros" role="group" aria-label="Filtrar por familia">
+<button aria-pressed="true" data-f="todas">Todas</button><button aria-pressed="false" data-f="negocio">Para tu negocio o tu grupo</button><button aria-pressed="false" data-f="taller">Para el taller y la técnica</button><button aria-pressed="false" data-f="dia">Para tu día a día</button><button aria-pressed="false" data-f="juego">Para jugar juntos</button>
+</div>
+<ul class="rejilla">
+<li class="grande" data-f="negocio"><a href="barrigo.html"><img src="recursos/apps/barrigo.png" alt="" loading="lazy"><span><b>BarriGO</b><span>Sellos, recompensas y pedidos sin comisión en los negocios de tu barrio.</span></span><i>Para tu negocio</i></a></li>
+<li data-f="negocio"><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.spos_puntodeventa"><img src="recursos/apps/spos.png" alt="" loading="lazy"><span><b>SPOS Punto de venta</b><span>Cobra, controla tu inventario y cierra caja.</span></span><i data-ir="Google Play →">Para tu negocio</i></a></li>
+<li data-f="negocio"><a href="https://play.google.com/store/apps/details?id=com.copypaste.tareapp"><img src="recursos/apps/tareapp.png" alt="" loading="lazy"><span><b>TareApp</b><span>Tareas y avisos para tus alumnos.</span></span><i data-ir="Google Play →">Para tu grupo</i></a></li>
+<li data-f="taller"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.llaveexacta"><img src="recursos/apps/llaveexacta.png" alt="" loading="lazy"><span><b>LlaveExacta</b><span>Qué llave le queda, torque y roscas.</span></span><i data-ir="Google Play →">Para el taller</i></a></li>
+<li data-f="taller"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.solaraislada"><img src="recursos/apps/solar.png" alt="" loading="lazy"><span><b>Calculadora Solar Aislada</b><span>Baterías, paneles, cable e inversor.</span></span><i data-ir="Google Play →">Para el taller</i></a></li>
+<li data-f="taller"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.revisacel"><img src="recursos/apps/revisacel.png" alt="" loading="lazy"><span><b>Revisacel</b><span>Revisa un teléfono usado en 2 minutos.</span></span><i data-ir="Google Play →">Para el taller</i></a></li>
+<li data-f="taller"><a href="https://play.google.com/store/apps/details?id=com.routerbridge"><img src="recursos/apps/routerbridge.png" alt="" loading="lazy"><span><b>Router Bridge Tool</b><span>Activa el modo bridge en tu módem Huawei.</span></span><i data-ir="Google Play →">Para el taller</i></a></li>
+<li data-f="dia"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.sazonario"><img src="recursos/apps/sazonario.png" alt="" loading="lazy"><span><b>Sazonario</b><span>Escanea tus recetas y ajusta las porciones.</span></span><i data-ir="Google Play →">Para tu día a día</i></a></li>
+<li data-f="dia"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.gasapp"><img src="recursos/apps/gasapp.png" alt="" loading="lazy"><span><b>GasApp</b><span>Encuentra el mejor precio de gasolina cerca.</span></span><i data-ir="Google Play →">Para tu día a día</i></a></li>
+<li data-f="dia"><a href="https://play.google.com/store/apps/details?id=com.copypaste.jzk.gymapp"><img src="recursos/apps/gymapp.png" alt="" loading="lazy"><span><b>GymApp</b><span>Arma tus rutinas y mide tu progreso.</span></span><i data-ir="Google Play →">Para tu día a día</i></a></li>
+<li data-f="dia"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.notbluetoothlag"><img src="recursos/apps/nolag.png" alt="" loading="lazy"><span><b>No Lag Bluetooth Sound</b><span>Evita que se corte el inicio del audio.</span></span><i data-ir="Google Play →">Para tu día a día</i></a></li>
+<li data-f="juego"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.sabiondo"><img src="recursos/apps/sabiondo.png" alt="" loading="lazy"><span><b>Sabiondo</b><span>Quiz en vivo: cada quien juega desde su celular.</span></span><i data-ir="Google Play →">Para jugar juntos</i></a></li>
+<li data-f="juego"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.mibarajaloteriamexicana"><img src="recursos/apps/loteria.png" alt="" loading="lazy"><span><b>Mi Lotería Mexicana</b><span>Lotería con tu familia y tus amigos.</span></span><i data-ir="Google Play →">Para jugar juntos</i></a></li>
+<li data-f="juego"><a href="https://play.google.com/store/apps/details?id=com.jzkstudios.adivinapp"><img src="recursos/apps/adivinapp.png" alt="" loading="lazy"><span><b>Adivinapp</b><span>Adivinanzas para jugar en fiestas.</span></span><i data-ir="Google Play →">Para jugar juntos</i></a></li>
+</ul>
 </div></section>
 
-<div class="noche">
-<section class="contacto" id="contacto"><div class="ancho">
+<section class="contacto uva" id="contacto"><div class="ancho">
+<div>
 <h2>Cuéntanos qué te hace falta.</h2>
 <p class="guia">Escríbenos qué haces hoy a mano. Si una app que ya existe lo resuelve, te lo decimos; si no, la hacemos.</p>
-<a class="boton lleno" href="mailto:contacto@jzkstudios.com.mx?subject=Quiero%20software%20para%20mi%20negocio">Escribir un correo</a>
-<p class="nota">contacto@jzkstudios.com.mx</p>
-</div></section>
-<footer><div class="ancho"><span>© 2026 Jzk Studios</span><a href="https://play.google.com/store/apps/developer?id=Jzk+Studios">Google Play</a><a href="jzkstudios-privacy.html">Política de privacidad</a></div></footer>
+<div class="puertas"><a class="boton lleno" href="mailto:contacto@jzkstudios.com.mx?subject=Quiero%20software%20para%20mi%20negocio">Escribir un correo</a></div>
 </div>
+<aside><b>Escríbenos directo</b><a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a><span class="nota">¿Dudas con una de nuestras apps?</span><a href="mailto:soporte@jzkstudios.com.mx">soporte@jzkstudios.com.mx</a></aside>
+</div></section>
+</main>
+
+<footer class="sitio"><div class="ancho">
+<div><img src="recursos/logo-color-fondo-oscuro.svg" alt="Jzk Studios"><p>Software que resuelve de raíz. Desarrollo a la medida y apps propias, desde México.</p></div>
+<div><h4>Estudio</h4><ul><li><a href="index.html#a-la-medida">A la medida</a></li><li><a href="index.html#apps">Apps</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></div>
+<div><h4>Privacidad</h4><ul><li><a href="jzkstudios-privacy.html">Política de privacidad</a></li><li><a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a></li></ul></div>
+<div><h4>Síguenos</h4><ul><li><a href="https://play.google.com/store/apps/developer?id=Jzk+Studios">Google Play</a></li><li><a href="https://www.facebook.com/JzkStudiosMX">Facebook</a></li><li><a href="https://www.instagram.com/jzkstudiosmx/">Instagram</a></li><li><a href="https://www.tiktok.com/@jzkstudiosmx">TikTok</a></li><li><a href="https://www.youtube.com/@JzkStudiosMX">YouTube</a></li></ul></div>
+<p class="base"><span>© 2026 Jzk Studios. Hecho en México.</span><span>Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.</span></p>
+</div></footer>
+<script>
+document.querySelectorAll('.filtros button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.rejilla li').forEach(li=>li.hidden=b.dataset.f!=='todas'&&li.dataset.f!==b.dataset.f)})
+</script>
 </body>
 </html>
