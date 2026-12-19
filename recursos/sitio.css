@@ -249,3 +249,4 @@ footer.sitio .base{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:spac
 .flechas button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--noche);background:#fff;color:var(--noche);font-size:1.2rem;cursor:pointer}
 .flechas button:hover{background:var(--noche);color:#fff}
 @media(max-width:900px){.carrusel .tiempo li{flex-basis:86%}}
+.carrusel .tiempo{overflow-anchor:none}
