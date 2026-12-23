@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descargas de Buril Láser - Jzk Studios</title>
+<meta name="description" content="Descarga Buril Láser para Docker, con su suma de comprobación. Corte y grabado láser de Jzk Studios.">
+<meta name="theme-color" content="#2B1A3A">
+<link rel="canonical" href="https://jzkstudios.com.mx/buril-descargas.html">
+<link rel="alternate" hreflang="es" href="https://jzkstudios.com.mx/buril-descargas.html">
+<link rel="alternate" hreflang="en" href="https://jzkstudios.com.mx/buril-descargas-en.html">
+<link rel="alternate" hreflang="pt-BR" href="https://jzkstudios.com.mx/buril-descargas-pt.html">
+<link rel="icon" href="recursos/favicon.ico" sizes="32x32">
+<link rel="icon" href="recursos/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="recursos/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="recursos/sitio.css">
+<style>
+.texto h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
+.texto ol{padding-left:1.4rem;margin:.8rem 0}
+.texto code{font:.92em ui-monospace,Consolas,monospace;background:#EFE9F5;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+.texto pre{background:#2B1A3A;border-radius:12px;padding:14px 16px;margin:.9rem 0;overflow:auto}
+.texto pre code{background:none;color:#fff;padding:0}
+.texto a.descarga{display:inline-block;background:#2B1A3A;color:#fff;font-weight:500;padding:12px 20px;border-radius:12px;text-decoration:none}
+.texto a.descarga:hover{opacity:.9}
+.peso{margin-left:10px;color:#6B5B7B}
+.idiomas{margin-top:1rem}
+</style>
+</head>
+<body>
+<header class="sitio"><div class="ancho">
+<a href="index.html"><img src="recursos/logo-color-fondo-oscuro.svg" alt="Jzk Studios"></a>
+<nav aria-label="Principal"><a href="index.html#apps">Apps</a><a href="index.html#a-la-medida">A la medida</a><a href="jzkstudios-privacy.html">Privacidad</a><a class="llamada" href="index.html#contacto">Contacto</a></nav>
+</div></header>
+
+<div class="noche cabeza"><div class="ancho">
+<span class="etiqueta">Buril Láser</span>
+<h1>Descargas</h1>
+<p class="guia">Buril Láser para tu computadora o tu servidor. Se compra una sola vez en su app de Android, y esa compra también abre estas versiones.</p>
+<span class="fecha">Versión 1.6.0 · 22 de diciembre de 2026</span>
+<p class="idiomas" role="navigation" aria-label="Idioma"><strong>Español</strong> · <a href="buril-descargas-en.html" hreflang="en" lang="en">English</a> · <a href="buril-descargas-pt.html" hreflang="pt-BR" lang="pt-BR">Português</a></p>
+</div></div>
+
+<div class="ancho legal">
+<aside class="indice" aria-label="Descargas">
+<ul>
+<li><a href="#docker">Buril con Docker</a></li>
+<li><a href="#comprobar">Comprueba lo que bajaste</a></li>
+<li><a href="#clave">La prueba y la clave</a></li>
+<li><a href="#windows">Windows</a></li>
+<li><a href="#legal">Términos y privacidad</a></li>
+</ul>
+</aside>
+
+<article class="texto">
+<!-- Esta página se arma sola desde el repo de Buril (tienda/descargas-web.mjs). No se edita a mano. -->
+<section id="docker">
+<h2>Buril con Docker</h2>
+<p>Para un equipo con Linux que se queda encendido junto al láser: una mini PC, un servidor o una Raspberry Pi de 64 bits. Buril se abre desde el navegador de cualquier aparato de tu red.</p>
+<p><a class="descarga" href="descargas/buril-1.6.0-docker.tar.gz" download>Descargar buril-1.6.0-docker.tar.gz</a> <span class="peso">1.7 MB</span></p>
+<h3>Cómo se instala</h3>
+<ol>
+<li>Instala Docker con su complemento Compose (<a href="https://docs.docker.com/engine/install/">docs.docker.com/engine/install</a>).</li>
+<li>Descomprime el paquete donde quieras que viva Buril: <code>tar -xzf buril-1.6.0-docker.tar.gz</code></li>
+<li>Entra a la carpeta y corre el instalador: <code>cd buril &amp;&amp; bash instalar.sh</code></li>
+<li>Abre en el navegador la dirección que te da al terminar. Es el puerto 8020.</li>
+</ol>
+<p>La guía completa viene dentro del paquete (<code>Guia.txt</code>), junto con los términos de uso y las licencias de terceros.</p>
+</section>
+
+<section id="comprobar">
+<h2>Comprueba lo que bajaste</h2>
+<p>Esta es la suma SHA-256 del archivo que publicamos. Si la tuya es distinta, el archivo llegó incompleto o no es el nuestro: no lo instales y avísanos.</p>
+<pre><code>478b0fe5153ad70420f8739df3005d30730df567f3922cdad67cf4f62672ac69</code></pre>
+<p>Para sacarla en tu equipo: <code>sha256sum buril-1.6.0-docker.tar.gz</code></p>
+<h3>Qué trae y cómo corre</h3>
+<ul>
+<li>Es un archivo comprimido con texto y el programa ya armado. No trae instaladores de Windows.</li>
+<li><code>instalar.sh</code> es un guion corto que puedes leer antes de correrlo: arma la imagen en tu equipo sobre la imagen oficial de Node y la enciende.</li>
+<li>El contenedor corre sin permisos de administrador, con el sistema de archivos de solo lectura, y solo escribe en la carpeta <code>datos</code>, donde viven tus trabajos.</li>
+</ul>
+</section>
+
+<section id="clave">
+<h2>La prueba y la clave</h2>
+<p>Tienes 14 días de prueba con todo abierto. Empiezan al terminar tu primer corte con una máquina real; la de práctica no cuenta. Después, para empezar un corte nuevo hace falta la clave. PARO, pausar y retomar un corte a medias nunca la piden.</p>
+<p>La clave sale de la compra en la app de Android: en la app, ve a Máquina y toca «Ver mi clave». Abre Buril en 3 computadoras a la vez.</p>
+</section>
+
+<section id="windows">
+<h2>Windows</h2>
+<p>Buril para Windows todavía no está disponible para descargar. Cuando lo esté, aparecerá aquí.</p>
+</section>
+
+<section id="legal">
+<h2>Términos y privacidad</h2>
+<p>Al usar Buril aceptas sus <a href="buril-terminos.html">términos de uso</a>. Qué datos usa y para qué está en la <a href="jzkstudios-privacy.html#buril">política de privacidad</a>.</p>
+</section>
+</article>
+</div>
+
+<footer class="sitio"><div class="ancho">
+<div><img src="recursos/logo-color-fondo-oscuro.svg" alt="Jzk Studios"><p>Software que resuelve de raíz. Desarrollo a la medida y apps propias, desde México.</p></div>
+<div><h4>Estudio</h4><ul><li><a href="index.html#a-la-medida">A la medida</a></li><li><a href="index.html#apps">Apps</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></div>
+<div><h4>Privacidad</h4><ul><li><a href="jzkstudios-privacy.html">Política de privacidad</a></li><li><a href="mailto:contacto@jzkstudios.com.mx">contacto@jzkstudios.com.mx</a></li></ul></div>
+<div><h4>Síguenos</h4><ul><li><a href="https://play.google.com/store/apps/developer?id=Jzk+Studios">Google Play</a></li><li><a href="https://www.facebook.com/JzkStudiosMX">Facebook</a></li><li><a href="https://www.instagram.com/jzkstudiosmx/">Instagram</a></li><li><a href="https://www.tiktok.com/@jzkstudiosmx">TikTok</a></li><li><a href="https://www.youtube.com/@JzkStudiosMX">YouTube</a></li></ul></div>
+<p class="base"><span>&copy; 2026 Jzk Studios. Todos los derechos reservados.</span></p>
+</div></footer>
+</body>
+</html>
