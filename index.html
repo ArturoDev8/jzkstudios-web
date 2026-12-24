@@ -21,13 +21,13 @@
 <link rel="stylesheet" href="recursos/sitio.css">
 <style>
 @media(prefers-reduced-motion:no-preference){
-.luna,.tronco,.copa>*{transform-box:view-box;animation:crecer .7s cubic-bezier(.2,.8,.2,1) both}
+.luna,.tronco,.copa{transform-box:view-box;animation:subir .7s cubic-bezier(.2,.8,.2,1) both}
 .luna{transform-origin:48px 50px;animation-name:salir}
 .tronco{transform-origin:62px 80px;animation-name:subir;animation-delay:.45s}
-.copa>*{transform-origin:62px 48px;animation-delay:calc(.8s + var(--n)*.09s)}
+.copa{transform-origin:62px 49px;animation:brotar 1.1s cubic-bezier(.3,1.35,.5,1) .85s both}
 @keyframes salir{from{opacity:0;transform:rotate(-40deg) scale(.92)}}
 @keyframes subir{from{transform:scaleY(0)}}
-@keyframes crecer{from{transform:scale(0)}}
+@keyframes brotar{from{transform:scale(0)}}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -48,7 +48,7 @@
 <svg viewBox="4 6 85.1 88" role="img" aria-label="Un árbol que crece desde la luna" style="overflow:visible">
 <path class="luna" fill="#F5B700" d="M55.3 6.7A44 44 0 1 0 89.1 65.7A36 36 0 1 1 55.3 6.7Z"/>
 <g fill="#fff"><path class="tronco" d="M58.5 48H65.5V67Q65.5 75 71.5 76.7Q62 81.5 52.5 76.7Q58.5 75 58.5 67Z"/>
-<g class="copa"><rect style="--n:0" x="50.5" y="38" width="23" height="12"/><circle style="--n:1" cx="50.5" cy="40" r="10"/><circle style="--n:2" cx="73.5" cy="40" r="10"/><circle style="--n:3" cx="62" cy="31" r="14"/></g></g>
+<g class="copa"><rect x="50.5" y="38" width="23" height="12"/><circle cx="50.5" cy="40" r="10"/><circle cx="73.5" cy="40" r="10"/><circle cx="62" cy="31" r="14"/></g></g>
 </svg>
 </div></div>
 
